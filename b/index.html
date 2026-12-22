@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#091623">
+<title>孤峰观星台 · 月下</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#06131d;color:#d3e0e1;overflow:hidden}canvas{display:block;width:100vw;height:100dvh;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
+#load{position:absolute;inset:0;background:#06131d;display:grid;place-content:center;text-align:center;font-family:"Songti SC",serif;letter-spacing:.24em;line-height:2.3;pointer-events:none;transition:opacity .45s}small{font:13px system-ui;letter-spacing:.085em;color:#91aab1;margin-top:9px}
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+</head>
+<body>
+<canvas aria-label="孤峰观星台。左右拖动环绕，上下拖动俯仰，滚轮或双指缩放，双击人物或建筑看近景，空格暂停或继续所有动画，R 回全景。"></canvas>
+<div id="load" role="status"><span>孤峰观星台</span><small>载入山景</small><small>拖动环绕　双击看近景　空格暂停　R 复位</small></div>
+<script type="module" src="./scene.js?round=2"></script>
+</body>
+</html>
